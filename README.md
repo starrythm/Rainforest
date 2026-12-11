@@ -30,9 +30,9 @@ await __take.still(5.3, 'try', 96)   // 第 5.3 秒，96 个子帧，存到 shot
 **在自己的电脑上**，于控制台里依次执行。RTX 4060 Laptop 画一帧约 5 秒，整部要两个多小时。
 
 ```js
-__take.go(() => __take.rollFilm())   // 1800 张画面，存到 shots/film/f/
-__take.roll.i                        // 看画到第几帧
-__take.go(() => __take.cut())        // 画完后合成 shots/film/rainforest.mp4，含声音
+__take.go(() => __take.rollFilm({ n: 96 }))   // 1800 张画面，存到 shots/film/f/
+__take.roll.i                                 // 看画到第几帧
+__take.go(() => __take.cut())                 // 画完后合成 shots/film/rainforest.mp4，含声音
 ```
 
 **在带 NVIDIA 显卡的 Linux 机器上**，成片就是这样渲的：Colab 的 L4，48 分钟。
