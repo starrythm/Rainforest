@@ -1,0 +1,2553 @@
+[
+ {
+  "id": "anthurium_botany_01",
+  "name": "Anthurium Botany 01",
+  "categories": [
+   "plants",
+   "nature",
+   "collection: the_shed",
+   "collection: smugglers_cove"
+  ],
+  "tags": [
+   "nature",
+   "bush",
+   "leaf",
+   "shrub",
+   "leaves",
+   "forest",
+   "plant",
+   "green",
+   "jungle",
+   "outdoor",
+   "botany"
+  ],
+  "folder": "assets/models/anthurium_botany_01",
+  "gltf": "assets/models/anthurium_botany_01/anthurium_botany_01_2k.gltf",
+  "res": "2k",
+  "triangles": 67152,
+  "bbox": [
+   2.796,
+   0.5,
+   1.798
+  ],
+  "bboxMin": [
+   -1.42,
+   -0.01,
+   -1.146
+  ],
+  "bboxMax": [
+   1.376,
+   0.489,
+   0.652
+  ],
+  "upAxis": "Y",
+  "units": "metres",
+  "bboxNote": "From POSITION accessor min/max transformed by the full node hierarchy (translation/rotation/scale applied). Whole-file extent: most foliage files contain several variants laid out side by side; see parts[] for per-variant sizes.",
+  "meshCount": 6,
+  "primitiveCount": 6,
+  "meshes": [
+   "Plane.016",
+   "Plane.026",
+   "Plane.032",
+   "Plane.039",
+   "Plane.019",
+   "Plane.020"
+  ],
+  "parts": [
+   {
+    "mesh": "Plane.016",
+    "node": "anthurium_botany_01_a",
+    "materials": [
+     "anthurium_botany_01"
+    ],
+    "triangles": 15808,
+    "size": [
+     0.896,
+     0.5,
+     1.142
+    ],
+    "center": [
+     -0.972,
+     0.24,
+     0.081
+    ]
+   },
+   {
+    "mesh": "Plane.026",
+    "node": "anthurium_botany_01_b",
+    "materials": [
+     "anthurium_botany_01"
+    ],
+    "triangles": 15544,
+    "size": [
+     0.757,
+     0.472,
+     0.572
+    ],
+    "center": [
+     -0.0,
+     0.229,
+     -0.019
+    ]
+   },
+   {
+    "mesh": "Plane.032",
+    "node": "anthurium_botany_04_d",
+    "materials": [
+     "anthurium_botany_01"
+    ],
+    "triangles": 10360,
+    "size": [
+     0.481,
+     0.301,
+     0.351
+    ],
+    "center": [
+     -1.008,
+     0.146,
+     -0.971
+    ]
+   },
+   {
+    "mesh": "Plane.039",
+    "node": "anthurium_botany_01_c",
+    "materials": [
+     "anthurium_botany_01"
+    ],
+    "triangles": 9072,
+    "size": [
+     0.601,
+     0.359,
+     0.657
+    ],
+    "center": [
+     1.076,
+     0.172,
+     -0.01
+    ]
+   },
+   {
+    "mesh": "Plane.019",
+    "node": "anthurium_botany_05_e",
+    "materials": [
+     "anthurium_botany_01"
+    ],
+    "triangles": 7664,
+    "size": [
+     0.32,
+     0.159,
+     0.29
+    ],
+    "center": [
+     -0.043,
+     0.076,
+     -0.922
+    ]
+   },
+   {
+    "mesh": "Plane.020",
+    "node": "anthurium_botany_06_f",
+    "materials": [
+     "anthurium_botany_01"
+    ],
+    "triangles": 8704,
+    "size": [
+     0.313,
+     0.139,
+     0.279
+    ],
+    "center": [
+     1.024,
+     0.065,
+     -0.964
+    ]
+   }
+  ],
+  "materials": [
+   {
+    "name": "anthurium_botany_01",
+    "alphaMode": "MASK",
+    "alphaCutoff": 0.5,
+    "doubleSided": true,
+    "maps": {
+     "baseColor": "textures/anthurium_botany_01_diff_2k.jpg",
+     "metallicRoughness": "textures/anthurium_botany_01_arm_2k.jpg",
+     "normal": "textures/anthurium_botany_01_nor_gl_2k.jpg",
+     "alphaMapSeparate": "textures/anthurium_botany_01_alpha_2k.jpg"
+    },
+    "extensions": [
+     "KHR_materials_specular",
+     "KHR_materials_ior"
+    ],
+    "hasAlphaInBaseColor": false
+   }
+  ],
+  "pot": null,
+  "note": "6 clumps of broad glossy dark-green anthurium-style aroid leaves, 0.14-0.5 m tall. Best tropical hero foliage of the set. ALPHA: the glTF baseColor is a JPG with no alpha channel, so the MASK/BLEND foliage material renders as solid quads as-is. The upstream alpha mask was downloaded separately to assets/models/anthurium_botany_01/textures/anthurium_botany_01_alpha_2k.jpg (not referenced by the .gltf): set material.alphaMap to it (same UVs, flipY=false), alphaTest ~0.5, transparent=false, side=DoubleSide.",
+  "sizeBytes": 7275042,
+  "authors": {
+   "Rob Tuytel": "scanning",
+   "Rico Cilliers": "modeling"
+  },
+  "source": "https://polyhaven.com/a/anthurium_botany_01",
+  "license": "CC0 1.0"
+ },
+ {
+  "id": "calathea_orbifolia_01",
+  "name": "Calathea Orbifolia 01",
+  "categories": [
+   "plants",
+   "nature",
+   "ground cover",
+   "collection: smugglers_cove"
+  ],
+  "tags": [
+   "nature",
+   "bush",
+   "leaf",
+   "shrub",
+   "green",
+   "leaves",
+   "forest",
+   "plant",
+   "jungle",
+   "outdoor",
+   "botany",
+   "decorative"
+  ],
+  "folder": "assets/models/calathea_orbifolia_01",
+  "gltf": "assets/models/calathea_orbifolia_01/calathea_orbifolia_01_2k.gltf",
+  "res": "2k",
+  "triangles": 16688,
+  "bbox": [
+   2.492,
+   0.424,
+   1.194
+  ],
+  "bboxMin": [
+   -1.294,
+   -0.008,
+   -0.315
+  ],
+  "bboxMax": [
+   1.198,
+   0.416,
+   0.878
+  ],
+  "upAxis": "Y",
+  "units": "metres",
+  "bboxNote": "From POSITION accessor min/max transformed by the full node hierarchy (translation/rotation/scale applied). Whole-file extent: most foliage files contain several variants laid out side by side; see parts[] for per-variant sizes.",
+  "meshCount": 5,
+  "primitiveCount": 5,
+  "meshes": [
+   "Plane.014",
+   "Plane.003",
+   "Cylinder.012",
+   "Plane.019",
+   "Cylinder.015"
+  ],
+  "parts": [
+   {
+    "mesh": "Plane.014",
+    "node": "calathea_orbifolia_01_a",
+    "materials": [
+     "calathea_orbifolia_01"
+    ],
+    "triangles": 5904,
+    "size": [
+     0.601,
+     0.424,
+     0.526
+    ],
+    "center": [
+     -0.993,
+     0.204,
+     -0.053
+    ]
+   },
+   {
+    "mesh": "Plane.003",
+    "node": "calathea_orbifolia_01_b",
+    "materials": [
+     "calathea_orbifolia_01"
+    ],
+    "triangles": 3446,
+    "size": [
+     0.347,
+     0.303,
+     0.44
+    ],
+    "center": [
+     -0.005,
+     0.146,
+     0.023
+    ]
+   },
+   {
+    "mesh": "Cylinder.012",
+    "node": "calathea_orbifolia_01_c",
+    "materials": [
+     "calathea_orbifolia_01"
+    ],
+    "triangles": 3542,
+    "size": [
+     0.375,
+     0.284,
+     0.384
+    ],
+    "center": [
+     1.01,
+     0.137,
+     -0.037
+    ]
+   },
+   {
+    "mesh": "Plane.019",
+    "node": "calathea_orbifolia_01_d",
+    "materials": [
+     "calathea_orbifolia_01"
+    ],
+    "triangles": 1802,
+    "size": [
+     0.226,
+     0.13,
+     0.163
+    ],
+    "center": [
+     -0.466,
+     0.062,
+     0.784
+    ]
+   },
+   {
+    "mesh": "Cylinder.015",
+    "node": "calathea_orbifolia_01_e",
+    "materials": [
+     "calathea_orbifolia_01"
+    ],
+    "triangles": 1994,
+    "size": [
+     0.213,
+     0.152,
+     0.252
+    ],
+    "center": [
+     0.497,
+     0.071,
+     0.752
+    ]
+   }
+  ],
+  "materials": [
+   {
+    "name": "calathea_orbifolia_01",
+    "alphaMode": "MASK",
+    "alphaCutoff": 0.5,
+    "doubleSided": true,
+    "maps": {
+     "baseColor": "textures/calathea_orbifolia_01_diff_2k.jpg",
+     "metallicRoughness": "textures/calathea_orbifolia_01_arm_2k.jpg",
+     "normal": "textures/calathea_orbifolia_01_nor_gl_2k.jpg",
+     "alphaMapSeparate": "textures/calathea_orbifolia_01_alpha_2k.jpg"
+    },
+    "extensions": [
+     "KHR_materials_specular",
+     "KHR_materials_ior"
+    ],
+    "hasAlphaInBaseColor": false
+   }
+  ],
+  "pot": null,
+  "note": "5 calathea orbifolia clumps, broad round ribbed striped leaves, 0.13-0.42 m tall. ALPHA: the glTF baseColor is a JPG with no alpha channel, so the MASK/BLEND foliage material renders as solid quads as-is. The upstream alpha mask was downloaded separately to assets/models/calathea_orbifolia_01/textures/calathea_orbifolia_01_alpha_2k.jpg (not referenced by the .gltf): set material.alphaMap to it (same UVs, flipY=false), alphaTest ~0.5, transparent=false, side=DoubleSide.",
+  "sizeBytes": 5951360,
+  "authors": {
+   "Rob Tuytel": "scanning",
+   "Rico Cilliers": "modeling"
+  },
+  "source": "https://polyhaven.com/a/calathea_orbifolia_01",
+  "license": "CC0 1.0"
+ },
+ {
+  "id": "pachira_aquatica_01",
+  "name": "Pachira Aquatica 01",
+  "categories": [
+   "plants",
+   "nature",
+   "collection: smugglers_cove"
+  ],
+  "tags": [
+   "nature",
+   "plant",
+   "shrub",
+   "leaves",
+   "forest",
+   "jungle",
+   "outdoor",
+   "bush",
+   "green",
+   "leaf",
+   "botany"
+  ],
+  "folder": "assets/models/pachira_aquatica_01",
+  "gltf": "assets/models/pachira_aquatica_01/pachira_aquatica_01_2k.gltf",
+  "res": "2k",
+  "triangles": 76914,
+  "bbox": [
+   6.869,
+   1.904,
+   0.997
+  ],
+  "bboxMin": [
+   -2.309,
+   -0.018,
+   -0.591
+  ],
+  "bboxMax": [
+   4.56,
+   1.886,
+   0.406
+  ],
+  "upAxis": "Y",
+  "units": "metres",
+  "bboxNote": "From POSITION accessor min/max transformed by the full node hierarchy (translation/rotation/scale applied). Whole-file extent: most foliage files contain several variants laid out side by side; see parts[] for per-variant sizes.",
+  "meshCount": 8,
+  "primitiveCount": 8,
+  "meshes": [
+   "mesh.001",
+   "Plane.002",
+   "Circle.001",
+   "Circle",
+   "Cylinder.027",
+   "Cylinder.118",
+   "Cylinder.092",
+   "Cylinder.051"
+  ],
+  "parts": [
+   {
+    "mesh": "mesh.001",
+    "node": "pachira_aquatica_01_bark_a",
+    "materials": [
+     "pachira_aquatica_01_bark"
+    ],
+    "triangles": 13453,
+    "size": [
+     0.233,
+     0.851,
+     0.241
+    ],
+    "center": [
+     -1.976,
+     0.408,
+     -0.01
+    ]
+   },
+   {
+    "mesh": "Plane.002",
+    "node": "pachira_aquatica_01_bark_b",
+    "materials": [
+     "pachira_aquatica_01_bark"
+    ],
+    "triangles": 584,
+    "size": [
+     0.155,
+     0.584,
+     0.23
+    ],
+    "center": [
+     0.055,
+     0.284,
+     0.087
+    ]
+   },
+   {
+    "mesh": "Circle.001",
+    "node": "pachira_aquatica_01_bark_c",
+    "materials": [
+     "pachira_aquatica_01_bark"
+    ],
+    "triangles": 3496,
+    "size": [
+     0.593,
+     1.002,
+     0.495
+    ],
+    "center": [
+     2.052,
+     0.495,
+     -0.12
+    ]
+   },
+   {
+    "mesh": "Circle",
+    "node": "pachira_aquatica_01_bark_d",
+    "materials": [
+     "pachira_aquatica_01_bark"
+    ],
+    "triangles": 3764,
+    "size": [
+     0.601,
+     1.627,
+     0.432
+    ],
+    "center": [
+     4.063,
+     0.798,
+     -0.093
+    ]
+   },
+   {
+    "mesh": "Cylinder.027",
+    "node": "pachira_aquatica_01_leaves_a",
+    "materials": [
+     "pachira_aquatica_01_leaves"
+    ],
+    "triangles": 9714,
+    "size": [
+     0.744,
+     0.74,
+     0.647
+    ],
+    "center": [
+     -1.937,
+     0.914,
+     0.047
+    ]
+   },
+   {
+    "mesh": "Cylinder.118",
+    "node": "pachira_aquatica_01_leaves_b",
+    "materials": [
+     "pachira_aquatica_01_leaves"
+    ],
+    "triangles": 4507,
+    "size": [
+     0.503,
+     0.518,
+     0.607
+    ],
+    "center": [
+     0.014,
+     0.468,
+     0.088
+    ]
+   },
+   {
+    "mesh": "Cylinder.092",
+    "node": "pachira_aquatica_01_leaves_c",
+    "materials": [
+     "pachira_aquatica_01_leaves"
+    ],
+    "triangles": 17055,
+    "size": [
+     0.975,
+     0.894,
+     0.924
+    ],
+    "center": [
+     2.109,
+     0.696,
+     -0.094
+    ]
+   },
+   {
+    "mesh": "Cylinder.051",
+    "node": "pachira_aquatica_01_leaves_d",
+    "materials": [
+     "pachira_aquatica_01_leaves"
+    ],
+    "triangles": 24341,
+    "size": [
+     1.054,
+     1.649,
+     0.997
+    ],
+    "center": [
+     4.033,
+     1.062,
+     -0.092
+    ]
+   }
+  ],
+  "materials": [
+   {
+    "name": "pachira_aquatica_01_bark",
+    "alphaMode": "OPAQUE",
+    "alphaCutoff": null,
+    "doubleSided": true,
+    "maps": {
+     "baseColor": "textures/pachira_aquatica_01_bark_diff_2k.jpg",
+     "metallicRoughness": "textures/pachira_aquatica_01_bark_arm_2k.jpg",
+     "normal": "textures/pachira_aquatica_01_bark_nor_gl_2k.jpg"
+    },
+    "hasAlphaInBaseColor": false
+   },
+   {
+    "name": "pachira_aquatica_01_leaves",
+    "alphaMode": "OPAQUE",
+    "alphaCutoff": null,
+    "doubleSided": true,
+    "maps": {
+     "baseColor": "textures/pachira_aquatica_01_leaves_diff_2k.jpg",
+     "metallicRoughness": "textures/pachira_aquatica_01_leaves_arm_2k.jpg",
+     "normal": "textures/pachira_aquatica_01_leaves_nor_gl_2k.jpg",
+     "alphaMapSeparate": "textures/pachira_aquatica_01_leaves_alpha_2k.jpg"
+    },
+    "hasAlphaInBaseColor": false
+   }
+  ],
+  "pot": null,
+  "note": "4 young Pachira aquatica (money tree) saplings, braided woody stems with palmate glossy leaf crowns, 0.6-1.65 m tall. Leaves material is OPAQUE in the glTF but has a leaves_alpha texture. ALPHA: the glTF baseColor is a JPG with no alpha channel, so the OPAQUE foliage material renders as solid quads as-is. The upstream alpha mask was downloaded separately to assets/models/pachira_aquatica_01/textures/pachira_aquatica_01_leaves_alpha_2k.jpg (not referenced by the .gltf): set material.alphaMap to it (same UVs, flipY=false), alphaTest ~0.5, transparent=false, side=DoubleSide.",
+  "sizeBytes": 12644472,
+  "authors": {
+   "Rob Tuytel": "scanning",
+   "Rico Cilliers": "modeling"
+  },
+  "source": "https://polyhaven.com/a/pachira_aquatica_01",
+  "license": "CC0 1.0"
+ },
+ {
+  "id": "fern_02",
+  "name": "Fern 02",
+  "categories": [
+   "plants",
+   "nature",
+   "collection: smugglers_cove",
+   "collection: pine_forest"
+  ],
+  "tags": [
+   "plant",
+   "fern",
+   "foliage",
+   "jungle",
+   "shrub",
+   "bush",
+   "leaf",
+   "leaves",
+   "green",
+   "nature",
+   "forest",
+   "outdoor"
+  ],
+  "folder": "assets/models/fern_02",
+  "gltf": "assets/models/fern_02/fern_02_2k.gltf",
+  "res": "2k",
+  "triangles": 6232,
+  "bbox": [
+   1.973,
+   0.428,
+   1.724
+  ],
+  "bboxMin": [
+   -0.528,
+   -0.031,
+   -0.422
+  ],
+  "bboxMax": [
+   1.444,
+   0.397,
+   1.302
+  ],
+  "upAxis": "Y",
+  "units": "metres",
+  "bboxNote": "From POSITION accessor min/max transformed by the full node hierarchy (translation/rotation/scale applied). Whole-file extent: most foliage files contain several variants laid out side by side; see parts[] for per-variant sizes.",
+  "meshCount": 4,
+  "primitiveCount": 4,
+  "meshes": [
+   "Plane.024",
+   "Plane.044",
+   "Plane.006",
+   "Plane.059"
+  ],
+  "parts": [
+   {
+    "mesh": "Plane.024",
+    "node": "fern_02_b",
+    "materials": [
+     "fern_02"
+    ],
+    "triangles": 2384,
+    "size": [
+     0.99,
+     0.428,
+     0.894
+    ],
+    "center": [
+     -0.033,
+     0.183,
+     0.025
+    ]
+   },
+   {
+    "mesh": "Plane.044",
+    "node": "fern_02_c",
+    "materials": [
+     "fern_02"
+    ],
+    "triangles": 2248,
+    "size": [
+     0.874,
+     0.349,
+     0.765
+    ],
+    "center": [
+     1.007,
+     0.146,
+     -0.035
+    ]
+   },
+   {
+    "mesh": "Plane.006",
+    "node": "fern_02_a",
+    "materials": [
+     "fern_02"
+    ],
+    "triangles": 784,
+    "size": [
+     0.552,
+     0.287,
+     0.613
+    ],
+    "center": [
+     -0.022,
+     0.115,
+     0.995
+    ]
+   },
+   {
+    "mesh": "Plane.059",
+    "node": "fern_02_d",
+    "materials": [
+     "fern_02"
+    ],
+    "triangles": 816,
+    "size": [
+     0.573,
+     0.213,
+     0.593
+    ],
+    "center": [
+     0.996,
+     0.093,
+     0.945
+    ]
+   }
+  ],
+  "materials": [
+   {
+    "name": "fern_02",
+    "alphaMode": "MASK",
+    "alphaCutoff": 0.5,
+    "doubleSided": true,
+    "maps": {
+     "baseColor": "textures/fern_02_diff_2k.jpg",
+     "metallicRoughness": "textures/fern_02_arm_2k.jpg",
+     "normal": "textures/fern_02_nor_gl_2k.jpg",
+     "alphaMapSeparate": "textures/fern_02_alpha_2k.jpg"
+    },
+    "hasAlphaInBaseColor": false
+   }
+  ],
+  "pot": null,
+  "note": "4 fern clumps, spreading serrated fronds, 0.2-0.43 m tall, ~0.55-1 m across. ALPHA: the glTF baseColor is a JPG with no alpha channel, so the MASK/BLEND foliage material renders as solid quads as-is. The upstream alpha mask was downloaded separately to assets/models/fern_02/textures/fern_02_alpha_2k.jpg (not referenced by the .gltf): set material.alphaMap to it (same UVs, flipY=false), alphaTest ~0.5, transparent=false, side=DoubleSide.",
+  "sizeBytes": 3972004,
+  "authors": {
+   "Rob Tuytel": "scanning",
+   "Rico Cilliers": "modeling"
+  },
+  "source": "https://polyhaven.com/a/fern_02",
+  "license": "CC0 1.0"
+ },
+ {
+  "id": "potted_plant_01",
+  "name": "Potted Plant 01",
+  "categories": [
+   "decorative",
+   "plants",
+   "potted plants",
+   "nature"
+  ],
+  "tags": [
+   "potplant",
+   "plant",
+   "terracotta",
+   "pot",
+   "vase",
+   "medium",
+   "leaf",
+   "green"
+  ],
+  "folder": "assets/models/potted_plant_01",
+  "gltf": "assets/models/potted_plant_01/potted_plant_01_2k.gltf",
+  "res": "2k",
+  "triangles": 176226,
+  "bbox": [
+   0.587,
+   1.35,
+   0.634
+  ],
+  "bboxMin": [
+   -0.338,
+   -0.014,
+   -0.364
+  ],
+  "bboxMax": [
+   0.249,
+   1.336,
+   0.27
+  ],
+  "upAxis": "Y",
+  "units": "metres",
+  "bboxNote": "From POSITION accessor min/max transformed by the full node hierarchy (translation/rotation/scale applied). Whole-file extent: most foliage files contain several variants laid out side by side; see parts[] for per-variant sizes.",
+  "meshCount": 4,
+  "primitiveCount": 4,
+  "meshes": [
+   "potted_plant_01_base_low",
+   "Circle.008",
+   "Circle.002",
+   "Plane.070"
+  ],
+  "parts": [
+   {
+    "mesh": "potted_plant_01_base_low",
+    "node": "potted_plant_01_stem",
+    "materials": [
+     "potted_plant_01_pot"
+    ],
+    "triangles": 7008,
+    "size": [
+     0.371,
+     0.856,
+     0.393
+    ],
+    "center": [
+     -0.049,
+     0.839,
+     -0.021
+    ]
+   },
+   {
+    "mesh": "Circle.008",
+    "node": "potted_plant_01_pebbles",
+    "materials": [
+     "potted_plant_01_pot"
+    ],
+    "triangles": 56878,
+    "size": [
+     0.43,
+     0.544,
+     0.431
+    ],
+    "center": [
+     -0.003,
+     0.258,
+     -0.002
+    ]
+   },
+   {
+    "mesh": "Circle.002",
+    "node": "potted_plant_01_pot",
+    "materials": [
+     "potted_plant_01_pot"
+    ],
+    "triangles": 5440,
+    "size": [
+     0.466,
+     0.531,
+     0.466
+    ],
+    "center": [
+     0.0,
+     0.266,
+     -0.0
+    ]
+   },
+   {
+    "mesh": "Plane.070",
+    "node": "potted_plant_01_leaves",
+    "materials": [
+     "potted_plant_01_leaves"
+    ],
+    "triangles": 106900,
+    "size": [
+     0.587,
+     0.753,
+     0.634
+    ],
+    "center": [
+     -0.045,
+     0.96,
+     -0.047
+    ]
+   }
+  ],
+  "materials": [
+   {
+    "name": "potted_plant_01_pot",
+    "alphaMode": "OPAQUE",
+    "alphaCutoff": null,
+    "doubleSided": true,
+    "maps": {
+     "baseColor": "textures/potted_plant_01_pot_diff_2k.jpg",
+     "metallicRoughness": "textures/potted_plant_01_pot_rough_2k.jpg",
+     "normal": "textures/potted_plant_01_pot_nor_gl_2k.jpg"
+    },
+    "hasAlphaInBaseColor": false
+   },
+   {
+    "name": "potted_plant_01_leaves",
+    "alphaMode": "MASK",
+    "alphaCutoff": 0.5,
+    "doubleSided": true,
+    "maps": {
+     "baseColor": "textures/potted_plant_01_leaves_diff_2k.jpg",
+     "metallicRoughness": "textures/potted_plant_01_leaves_rough_2k.jpg",
+     "normal": "textures/potted_plant_01_leaves_nor_gl_2k.jpg",
+     "alphaMapSeparate": "textures/potted_plant_01_leaves_alpha_2k.jpg"
+    },
+    "hasAlphaInBaseColor": false
+   }
+  ],
+  "pot": "nodes potted_plant_01_pot + potted_plant_01_pebbles (material potted_plant_01_pot, shared with node potted_plant_01_stem)",
+  "note": "Small woody plant (ficus/aralia-like, scalloped leaves) in a terracotta pedestal pot. Pot, pebbles and stem share material potted_plant_01_pot, so hide by NODE name (potted_plant_01_pot, potted_plant_01_pebbles); keep potted_plant_01_stem + potted_plant_01_leaves. Soil level ~0.53 m; translate down by ~0.53 m after hiding the pot. ALPHA: the glTF baseColor is a JPG with no alpha channel, so the MASK/BLEND foliage material renders as solid quads as-is. The upstream alpha mask was downloaded separately to assets/models/potted_plant_01/textures/potted_plant_01_leaves_alpha_2k.jpg (not referenced by the .gltf): set material.alphaMap to it (same UVs, flipY=false), alphaTest ~0.5, transparent=false, side=DoubleSide.",
+  "sizeBytes": 9231092,
+  "authors": {
+   "Rico Cilliers": "All"
+  },
+  "source": "https://polyhaven.com/a/potted_plant_01",
+  "license": "CC0 1.0"
+ },
+ {
+  "id": "potted_plant_02",
+  "name": "Potted Plant 02",
+  "categories": [
+   "decorative",
+   "plants",
+   "potted plants",
+   "nature"
+  ],
+  "tags": [
+   "potplant",
+   "plant",
+   "pot",
+   "vase",
+   "medium",
+   "leaf",
+   "green",
+   "terracotta"
+  ],
+  "folder": "assets/models/potted_plant_02",
+  "gltf": "assets/models/potted_plant_02/potted_plant_02_2k.gltf",
+  "res": "2k",
+  "triangles": 69806,
+  "bbox": [
+   0.701,
+   0.841,
+   0.657
+  ],
+  "bboxMin": [
+   -0.397,
+   0.0,
+   -0.42
+  ],
+  "bboxMax": [
+   0.304,
+   0.841,
+   0.237
+  ],
+  "upAxis": "Y",
+  "units": "metres",
+  "bboxNote": "From POSITION accessor min/max transformed by the full node hierarchy (translation/rotation/scale applied). Whole-file extent: most foliage files contain several variants laid out side by side; see parts[] for per-variant sizes.",
+  "meshCount": 3,
+  "primitiveCount": 3,
+  "meshes": [
+   "Circle",
+   "Circle.001",
+   "low.008"
+  ],
+  "parts": [
+   {
+    "mesh": "Circle",
+    "node": "potted_plant_02_pot",
+    "materials": [
+     "potted_plant_02_pot"
+    ],
+    "triangles": 5184,
+    "size": [
+     0.474,
+     0.336,
+     0.474
+    ],
+    "center": [
+     0.0,
+     0.168,
+     0.0
+    ]
+   },
+   {
+    "mesh": "Circle.001",
+    "node": "potted_plant_02_leaves",
+    "materials": [
+     "potted_plant_02_leaves"
+    ],
+    "triangles": 10692,
+    "size": [
+     0.701,
+     0.633,
+     0.643
+    ],
+    "center": [
+     -0.046,
+     0.525,
+     -0.099
+    ]
+   },
+   {
+    "mesh": "low.008",
+    "node": "potted_plant_02_dirt",
+    "materials": [
+     "potted_plant_02_pot"
+    ],
+    "triangles": 53930,
+    "size": [
+     0.414,
+     0.044,
+     0.411
+    ],
+    "center": [
+     -0.001,
+     0.319,
+     -0.002
+    ]
+   }
+  ],
+  "materials": [
+   {
+    "name": "potted_plant_02_pot",
+    "alphaMode": "OPAQUE",
+    "alphaCutoff": null,
+    "doubleSided": true,
+    "maps": {
+     "baseColor": "textures/potted_plant_02_pot_diff_2k.jpg",
+     "metallicRoughness": "textures/potted_plant_02_pot_rough_2k.jpg",
+     "normal": "textures/potted_plant_02_pot_nor_gl_2k.jpg"
+    },
+    "hasAlphaInBaseColor": false
+   },
+   {
+    "name": "potted_plant_02_leaves",
+    "alphaMode": "MASK",
+    "alphaCutoff": 0.5,
+    "doubleSided": true,
+    "maps": {
+     "baseColor": "textures/potted_plant_02_leaves_diff_2k.jpg",
+     "metallicRoughness": "textures/potted_plant_02_leaves_rough_2k.jpg",
+     "normal": "textures/potted_plant_02_leaves_nor_gl_2k.jpg",
+     "alphaMapSeparate": "textures/potted_plant_02_leaves_alpha_2k.jpg"
+    },
+    "hasAlphaInBaseColor": false
+   }
+  ],
+  "pot": "nodes potted_plant_02_pot + potted_plant_02_dirt (material potted_plant_02_pot; leaves material is separate)",
+  "note": "Syngonium/alocasia-like arrowhead aroid with large veined leaves in a terracotta pot. Pot (node potted_plant_02_pot) and soil disc (node potted_plant_02_dirt) use material potted_plant_02_pot; the leaves are a separate mesh/material (potted_plant_02_leaves). Soil level ~0.32 m; some leaves droop ~0.11 m below soil level (over the rim), so they will clip the ground slightly when unpotted. ALPHA: the glTF baseColor is a JPG with no alpha channel, so the MASK/BLEND foliage material renders as solid quads as-is. The upstream alpha mask was downloaded separately to assets/models/potted_plant_02/textures/potted_plant_02_leaves_alpha_2k.jpg (not referenced by the .gltf): set material.alphaMap to it (same UVs, flipY=false), alphaTest ~0.5, transparent=false, side=DoubleSide.",
+  "sizeBytes": 5019620,
+  "authors": {
+   "Rico Cilliers": "All"
+  },
+  "source": "https://polyhaven.com/a/potted_plant_02",
+  "license": "CC0 1.0"
+ },
+ {
+  "id": "dead_tree_trunk",
+  "name": "Dead Tree Trunk",
+  "categories": [
+   "nature",
+   "plants",
+   "ground cover",
+   "collection: pine_forest",
+   "collection: verdant_trail"
+  ],
+  "tags": [
+   "log",
+   "dead tree",
+   "tree",
+   "trunk",
+   "bark",
+   "natural",
+   "foliage",
+   "nature",
+   "forest",
+   "plant",
+   "dead",
+   "dry",
+   "woodland",
+   "decayed",
+   "rough texture",
+   "forest floor"
+  ],
+  "folder": "assets/models/dead_tree_trunk",
+  "gltf": "assets/models/dead_tree_trunk/dead_tree_trunk_2k.gltf",
+  "res": "2k",
+  "triangles": 101802,
+  "bbox": [
+   3.051,
+   0.29,
+   0.278
+  ],
+  "bboxMin": [
+   -1.539,
+   -0.028,
+   -0.171
+  ],
+  "bboxMax": [
+   1.512,
+   0.263,
+   0.107
+  ],
+  "upAxis": "Y",
+  "units": "metres",
+  "bboxNote": "From POSITION accessor min/max transformed by the full node hierarchy (translation/rotation/scale applied). Whole-file extent: most foliage files contain several variants laid out side by side; see parts[] for per-variant sizes.",
+  "meshCount": 1,
+  "primitiveCount": 1,
+  "meshes": [
+   "dead_tree"
+  ],
+  "parts": [
+   {
+    "mesh": "dead_tree",
+    "node": "dead_tree_trunk",
+    "materials": [
+     "dead_tree_trunk"
+    ],
+    "triangles": 101802,
+    "size": [
+     3.051,
+     0.29,
+     0.278
+    ],
+    "center": [
+     -0.014,
+     0.117,
+     -0.032
+    ]
+   }
+  ],
+  "materials": [
+   {
+    "name": "dead_tree_trunk",
+    "alphaMode": "OPAQUE",
+    "alphaCutoff": null,
+    "doubleSided": true,
+    "maps": {
+     "baseColor": "textures/dead_tree_trunk_diff_2k.jpg",
+     "metallicRoughness": "textures/dead_tree_trunk_arm_2k.jpg",
+     "normal": "textures/dead_tree_trunk_nor_gl_2k.jpg"
+    },
+    "hasAlphaInBaseColor": false
+   }
+  ],
+  "pot": null,
+  "note": "Long thin fallen dead log, 3.05 m long, ~0.29 m diameter, cracked bark with mossy patches.",
+  "sizeBytes": 11290354,
+  "authors": {
+   "Rob Tuytel": "All"
+  },
+  "source": "https://polyhaven.com/a/dead_tree_trunk",
+  "license": "CC0 1.0"
+ },
+ {
+  "id": "dead_tree_trunk_02",
+  "name": "Dead Tree Trunk 02",
+  "categories": [
+   "nature",
+   "plants",
+   "trees",
+   "collection: verdant_trail"
+  ],
+  "tags": [
+   "trunk",
+   "log",
+   "tree trunk",
+   "dead",
+   "decayed",
+   "dry",
+   "rough texture",
+   "forest floor",
+   "stump",
+   "bark",
+   "woodland",
+   "debris",
+   "environment",
+   "ground cover"
+  ],
+  "folder": "assets/models/dead_tree_trunk_02",
+  "gltf": "assets/models/dead_tree_trunk_02/dead_tree_trunk_02_2k.gltf",
+  "res": "2k",
+  "triangles": 83128,
+  "bbox": [
+   4.051,
+   1.055,
+   1.056
+  ],
+  "bboxMin": [
+   -1.924,
+   -0.328,
+   -0.501
+  ],
+  "bboxMax": [
+   2.127,
+   0.727,
+   0.555
+  ],
+  "upAxis": "Y",
+  "units": "metres",
+  "bboxNote": "From POSITION accessor min/max transformed by the full node hierarchy (translation/rotation/scale applied). Whole-file extent: most foliage files contain several variants laid out side by side; see parts[] for per-variant sizes.",
+  "meshCount": 1,
+  "primitiveCount": 1,
+  "meshes": [
+   "fallen_log_5m_PROXY.002"
+  ],
+  "parts": [
+   {
+    "mesh": "fallen_log_5m_PROXY.002",
+    "node": "dead_tree_trunk_02",
+    "materials": [
+     "dead_tree_trunk_02"
+    ],
+    "triangles": 83128,
+    "size": [
+     4.051,
+     1.055,
+     1.056
+    ],
+    "center": [
+     0.101,
+     0.199,
+     0.027
+    ]
+   }
+  ],
+  "materials": [
+   {
+    "name": "dead_tree_trunk_02",
+    "alphaMode": "OPAQUE",
+    "alphaCutoff": null,
+    "doubleSided": true,
+    "maps": {
+     "baseColor": "textures/dead_tree_trunk_02_diff_2k.jpg",
+     "metallicRoughness": "textures/dead_tree_trunk_02_arm_2k.jpg",
+     "normal": "textures/dead_tree_trunk_02_nor_gl_2k.jpg"
+    },
+    "hasAlphaInBaseColor": false
+   }
+  ],
+  "pot": null,
+  "note": "Fallen decayed trunk with broken stub, 4.05 m long, ~1 m diameter. Good rotting-log hero.",
+  "sizeBytes": 13351323,
+  "authors": {
+   "Jenelle van Heerden": "Photography",
+   "Rico Cilliers": "processing"
+  },
+  "source": "https://polyhaven.com/a/dead_tree_trunk_02",
+  "license": "CC0 1.0"
+ },
+ {
+  "id": "tree_stump_01",
+  "name": "Tree Stump 01",
+  "categories": [
+   "nature",
+   "plants",
+   "ground cover",
+   "trees",
+   "collection: pine_forest"
+  ],
+  "tags": [
+   "tree",
+   "trunk",
+   "stump",
+   "dead tree",
+   "bark",
+   "forest",
+   "natural",
+   "nature",
+   "woodland",
+   "foliage",
+   "environment",
+   "forest floor",
+   "leaf",
+   "dead",
+   "roots",
+   "decayed",
+   "log",
+   "dry",
+   "mossy",
+   "debris",
+   "ground cover",
+   "moss",
+   "rough texture"
+  ],
+  "folder": "assets/models/tree_stump_01",
+  "gltf": "assets/models/tree_stump_01/tree_stump_01_2k.gltf",
+  "res": "2k",
+  "triangles": 41046,
+  "bbox": [
+   1.426,
+   0.573,
+   1.59
+  ],
+  "bboxMin": [
+   -0.784,
+   -0.193,
+   -0.76
+  ],
+  "bboxMax": [
+   0.641,
+   0.38,
+   0.83
+  ],
+  "upAxis": "Y",
+  "units": "metres",
+  "bboxNote": "From POSITION accessor min/max transformed by the full node hierarchy (translation/rotation/scale applied). Whole-file extent: most foliage files contain several variants laid out side by side; see parts[] for per-variant sizes.",
+  "meshCount": 1,
+  "primitiveCount": 1,
+  "meshes": [
+   "tt_01_rep.001"
+  ],
+  "parts": [
+   {
+    "mesh": "tt_01_rep.001",
+    "node": "tree_stump_01",
+    "materials": [
+     "tree_stump_01"
+    ],
+    "triangles": 41046,
+    "size": [
+     1.426,
+     0.573,
+     1.59
+    ],
+    "center": [
+     -0.072,
+     0.093,
+     0.035
+    ]
+   }
+  ],
+  "materials": [
+   {
+    "name": "tree_stump_01",
+    "alphaMode": "OPAQUE",
+    "alphaCutoff": null,
+    "doubleSided": true,
+    "maps": {
+     "baseColor": "textures/tree_stump_01_diff_2k.jpg",
+     "metallicRoughness": "textures/tree_stump_01_arm_2k.jpg",
+     "normal": "textures/tree_stump_01_nor_gl_2k.jpg"
+    },
+    "hasAlphaInBaseColor": false
+   }
+  ],
+  "pot": null,
+  "note": "Decayed tree stump with exposed roots and baked-in leaf-litter ground skirt, 1.4x1.6 m footprint, 0.57 m tall.",
+  "sizeBytes": 11375163,
+  "authors": {
+   "Rob Tuytel": "All"
+  },
+  "source": "https://polyhaven.com/a/tree_stump_01",
+  "license": "CC0 1.0"
+ },
+ {
+  "id": "tree_stump_02",
+  "name": "Tree Stump 02",
+  "categories": [
+   "nature",
+   "plants",
+   "ground cover",
+   "trees",
+   "collection: pine_forest"
+  ],
+  "tags": [
+   "woodland",
+   "tree",
+   "stump",
+   "dead",
+   "environment",
+   "trunk",
+   "bark",
+   "forest",
+   "natural",
+   "forest floor",
+   "dry",
+   "dead tree",
+   "decayed",
+   "mossy",
+   "moss",
+   "rough texture",
+   "roots",
+   "leaf",
+   "leaves"
+  ],
+  "folder": "assets/models/tree_stump_02",
+  "gltf": "assets/models/tree_stump_02/tree_stump_02_2k.gltf",
+  "res": "2k",
+  "triangles": 62345,
+  "bbox": [
+   1.522,
+   0.522,
+   1.393
+  ],
+  "bboxMin": [
+   -0.718,
+   -0.233,
+   -0.674
+  ],
+  "bboxMax": [
+   0.804,
+   0.289,
+   0.718
+  ],
+  "upAxis": "Y",
+  "units": "metres",
+  "bboxNote": "From POSITION accessor min/max transformed by the full node hierarchy (translation/rotation/scale applied). Whole-file extent: most foliage files contain several variants laid out side by side; see parts[] for per-variant sizes.",
+  "meshCount": 1,
+  "primitiveCount": 1,
+  "meshes": [
+   "tt_02_reproject.001"
+  ],
+  "parts": [
+   {
+    "mesh": "tt_02_reproject.001",
+    "node": "tree_stump_02",
+    "materials": [
+     "tree_stump_02"
+    ],
+    "triangles": 62345,
+    "size": [
+     1.522,
+     0.522,
+     1.393
+    ],
+    "center": [
+     0.043,
+     0.028,
+     0.022
+    ]
+   }
+  ],
+  "materials": [
+   {
+    "name": "tree_stump_02",
+    "alphaMode": "OPAQUE",
+    "alphaCutoff": null,
+    "doubleSided": true,
+    "maps": {
+     "baseColor": "textures/tree_stump_02_diff_2k.jpg",
+     "metallicRoughness": "textures/tree_stump_02_arm_2k.jpg",
+     "normal": "textures/tree_stump_02_nor_gl_2k.jpg"
+    },
+    "hasAlphaInBaseColor": false
+   }
+  ],
+  "pot": null,
+  "note": "Mossy decayed stump with exposed roots and leaf-litter ground skirt, 1.5x1.4 m, 0.52 m tall.",
+  "sizeBytes": 13029280,
+  "authors": {
+   "Rob Tuytel": "All"
+  },
+  "source": "https://polyhaven.com/a/tree_stump_02",
+  "license": "CC0 1.0"
+ },
+ {
+  "id": "shrub_sorrel_01",
+  "name": "Shrub Sorrel 01",
+  "categories": [
+   "plants",
+   "flowers",
+   "nature",
+   "collection: smugglers_cove"
+  ],
+  "tags": [
+   "nature",
+   "sorrel",
+   "potplant",
+   "bush",
+   "shrub",
+   "leaf",
+   "leaves",
+   "green",
+   "small",
+   "forest",
+   "field",
+   "floral",
+   "flower"
+  ],
+  "folder": "assets/models/shrub_sorrel_01",
+  "gltf": "assets/models/shrub_sorrel_01/shrub_sorrel_01_1k.gltf",
+  "res": "1k",
+  "triangles": 3319,
+  "bbox": [
+   0.352,
+   0.058,
+   0.146
+  ],
+  "bboxMin": [
+   -0.186,
+   -0.001,
+   -0.124
+  ],
+  "bboxMax": [
+   0.166,
+   0.057,
+   0.023
+  ],
+  "upAxis": "Y",
+  "units": "metres",
+  "bboxNote": "From POSITION accessor min/max transformed by the full node hierarchy (translation/rotation/scale applied). Whole-file extent: most foliage files contain several variants laid out side by side; see parts[] for per-variant sizes.",
+  "meshCount": 11,
+  "primitiveCount": 11,
+  "meshes": [
+   "Plane.016",
+   "Plane.020",
+   "Plane.026",
+   "Plane.030",
+   "Plane.038",
+   "Plane.044",
+   "Plane.047",
+   "Plane.015",
+   "Plane.014",
+   "Plane.013",
+   "Plane.012"
+  ],
+  "parts": [
+   {
+    "mesh": "Plane.016",
+    "node": "shrub_sorrel_01_k",
+    "materials": [
+     "shrub_sorrel_01"
+    ],
+    "triangles": 148,
+    "size": [
+     0.015,
+     0.058,
+     0.013
+    ],
+    "center": [
+     0.103,
+     0.028,
+     -0.0
+    ]
+   },
+   {
+    "mesh": "Plane.020",
+    "node": "shrub_sorrel_01_b",
+    "materials": [
+     "shrub_sorrel_01"
+    ],
+    "triangles": 414,
+    "size": [
+     0.073,
+     0.049,
+     0.059
+    ],
+    "center": [
+     -0.089,
+     0.024,
+     -0.084
+    ]
+   },
+   {
+    "mesh": "Plane.026",
+    "node": "shrub_sorrel_01_a",
+    "materials": [
+     "shrub_sorrel_01"
+    ],
+    "triangles": 353,
+    "size": [
+     0.038,
+     0.056,
+     0.055
+    ],
+    "center": [
+     -0.167,
+     0.028,
+     -0.096
+    ]
+   },
+   {
+    "mesh": "Plane.030",
+    "node": "shrub_sorrel_01_c",
+    "materials": [
+     "shrub_sorrel_01"
+    ],
+    "triangles": 284,
+    "size": [
+     0.042,
+     0.035,
+     0.039
+    ],
+    "center": [
+     -0.018,
+     0.017,
+     -0.09
+    ]
+   },
+   {
+    "mesh": "Plane.038",
+    "node": "shrub_sorrel_01_d",
+    "materials": [
+     "shrub_sorrel_01"
+    ],
+    "triangles": 990,
+    "size": [
+     0.061,
+     0.054,
+     0.049
+    ],
+    "center": [
+     0.056,
+     0.026,
+     -0.094
+    ]
+   },
+   {
+    "mesh": "Plane.044",
+    "node": "shrub_sorrel_01_e",
+    "materials": [
+     "shrub_sorrel_01"
+    ],
+    "triangles": 503,
+    "size": [
+     0.064,
+     0.045,
+     0.051
+    ],
+    "center": [
+     0.134,
+     0.022,
+     -0.088
+    ]
+   },
+   {
+    "mesh": "Plane.047",
+    "node": "shrub_sorrel_01_f",
+    "materials": [
+     "shrub_sorrel_01"
+    ],
+    "triangles": 355,
+    "size": [
+     0.032,
+     0.023,
+     0.045
+    ],
+    "center": [
+     -0.119,
+     0.011,
+     -0.004
+    ]
+   },
+   {
+    "mesh": "Plane.015",
+    "node": "shrub_sorrel_01_g",
+    "materials": [
+     "shrub_sorrel_01"
+    ],
+    "triangles": 71,
+    "size": [
+     0.021,
+     0.037,
+     0.018
+    ],
+    "center": [
+     -0.073,
+     0.018,
+     0.005
+    ]
+   },
+   {
+    "mesh": "Plane.014",
+    "node": "shrub_sorrel_01_h",
+    "materials": [
+     "shrub_sorrel_01"
+    ],
+    "triangles": 71,
+    "size": [
+     0.017,
+     0.036,
+     0.026
+    ],
+    "center": [
+     -0.031,
+     0.018,
+     0.009
+    ]
+   },
+   {
+    "mesh": "Plane.013",
+    "node": "shrub_sorrel_01_i",
+    "materials": [
+     "shrub_sorrel_01"
+    ],
+    "triangles": 63,
+    "size": [
+     0.027,
+     0.041,
+     0.024
+    ],
+    "center": [
+     0.024,
+     0.02,
+     0.002
+    ]
+   },
+   {
+    "mesh": "Plane.012",
+    "node": "shrub_sorrel_01_j",
+    "materials": [
+     "shrub_sorrel_01"
+    ],
+    "triangles": 67,
+    "size": [
+     0.024,
+     0.045,
+     0.022
+    ],
+    "center": [
+     0.067,
+     0.021,
+     0.007
+    ]
+   }
+  ],
+  "materials": [
+   {
+    "name": "shrub_sorrel_01",
+    "alphaMode": "MASK",
+    "alphaCutoff": 0.5,
+    "doubleSided": true,
+    "maps": {
+     "baseColor": "textures/shrub_sorrel_01_diff_1k.jpg",
+     "metallicRoughness": "textures/shrub_sorrel_01_arm_1k.jpg",
+     "normal": "textures/shrub_sorrel_01_nor_gl_1k.jpg",
+     "alphaMapSeparate": "textures/shrub_sorrel_01_alpha_1k.jpg"
+    },
+    "hasAlphaInBaseColor": false
+   }
+  ],
+  "pot": null,
+  "note": "Tiny wood-sorrel (Oxalis) clumps with clover leaves and a few small pink flowers, 2-6 cm tall: seedling/ground-cover scale. ALPHA: the glTF baseColor is a JPG with no alpha channel, so the MASK/BLEND foliage material renders as solid quads as-is. The upstream alpha mask was downloaded separately to assets/models/shrub_sorrel_01/textures/shrub_sorrel_01_alpha_1k.jpg (not referenced by the .gltf): set material.alphaMap to it (same UVs, flipY=false), alphaTest ~0.5, transparent=false, side=DoubleSide.",
+  "sizeBytes": 1326412,
+  "authors": {
+   "Rico Cilliers": "All"
+  },
+  "source": "https://polyhaven.com/a/shrub_sorrel_01",
+  "license": "CC0 1.0"
+ },
+ {
+  "id": "weed_plant_02",
+  "name": "Weed Plant 02",
+  "categories": [
+   "nature",
+   "plants",
+   "ground cover",
+   "collection: the_shed"
+  ],
+  "tags": [
+   "nature",
+   "natural",
+   "bush",
+   "shrub",
+   "green",
+   "plant",
+   "outdoor",
+   "leaf",
+   "botany",
+   "leaves",
+   "forest",
+   "jungle",
+   "foliage",
+   "small",
+   "field",
+   "meadow"
+  ],
+  "folder": "assets/models/weed_plant_02",
+  "gltf": "assets/models/weed_plant_02/weed_plant_02_1k.gltf",
+  "res": "1k",
+  "triangles": 11116,
+  "bbox": [
+   2.125,
+   0.075,
+   0.291
+  ],
+  "bboxMin": [
+   -0.086,
+   -0.009,
+   -0.111
+  ],
+  "bboxMax": [
+   2.04,
+   0.067,
+   0.18
+  ],
+  "upAxis": "Y",
+  "units": "metres",
+  "bboxNote": "From POSITION accessor min/max transformed by the full node hierarchy (translation/rotation/scale applied). Whole-file extent: most foliage files contain several variants laid out side by side; see parts[] for per-variant sizes.",
+  "meshCount": 5,
+  "primitiveCount": 5,
+  "meshes": [
+   "Plane.001",
+   "Plane.003",
+   "Plane.033",
+   "Plane.042",
+   "Plane.012"
+  ],
+  "parts": [
+   {
+    "mesh": "Plane.001",
+    "node": "weed_plant_02_a_LOD0",
+    "materials": [
+     "weed_plant_02"
+    ],
+    "triangles": 2967,
+    "size": [
+     0.219,
+     0.072,
+     0.291
+    ],
+    "center": [
+     0.024,
+     0.028,
+     0.034
+    ]
+   },
+   {
+    "mesh": "Plane.003",
+    "node": "weed_plant_02_b_LOD0",
+    "materials": [
+     "weed_plant_02"
+    ],
+    "triangles": 2273,
+    "size": [
+     0.188,
+     0.068,
+     0.199
+    ],
+    "center": [
+     0.518,
+     0.033,
+     -0.012
+    ]
+   },
+   {
+    "mesh": "Plane.033",
+    "node": "weed_plant_02_c_LOD0",
+    "materials": [
+     "weed_plant_02"
+    ],
+    "triangles": 1766,
+    "size": [
+     0.142,
+     0.055,
+     0.143
+    ],
+    "center": [
+     1.009,
+     0.026,
+     0.004
+    ]
+   },
+   {
+    "mesh": "Plane.042",
+    "node": "weed_plant_02_d_LOD0",
+    "materials": [
+     "weed_plant_02"
+    ],
+    "triangles": 1928,
+    "size": [
+     0.154,
+     0.039,
+     0.108
+    ],
+    "center": [
+     1.5,
+     0.019,
+     -0.008
+    ]
+   },
+   {
+    "mesh": "Plane.012",
+    "node": "weed_plant_02_e_LOD0",
+    "materials": [
+     "weed_plant_02"
+    ],
+    "triangles": 2182,
+    "size": [
+     0.119,
+     0.04,
+     0.061
+    ],
+    "center": [
+     1.98,
+     0.017,
+     -0.003
+    ]
+   }
+  ],
+  "materials": [
+   {
+    "name": "weed_plant_02",
+    "alphaMode": "MASK",
+    "alphaCutoff": 0.5,
+    "doubleSided": true,
+    "maps": {
+     "baseColor": "textures/weed_plant_02_diff_1k.jpg",
+     "metallicRoughness": "textures/weed_plant_02_arm_1k.jpg",
+     "normal": "textures/weed_plant_02_nor_gl_1k.jpg",
+     "alphaMapSeparate": "textures/weed_plant_02_alpha_1k.jpg"
+    },
+    "hasAlphaInBaseColor": false
+   }
+  ],
+  "pot": null,
+  "note": "5 low glossy weed rosettes with reddish stems, 4-7 cm tall. ALPHA: the glTF baseColor is a JPG with no alpha channel, so the MASK/BLEND foliage material renders as solid quads as-is. The upstream alpha mask was downloaded separately to assets/models/weed_plant_02/textures/weed_plant_02_alpha_1k.jpg (not referenced by the .gltf): set material.alphaMap to it (same UVs, flipY=false), alphaTest ~0.5, transparent=false, side=DoubleSide.",
+  "sizeBytes": 2217103,
+  "authors": {
+   "Rob Tuytel": "Photography",
+   "Rico Cilliers": "Modeling"
+  },
+  "source": "https://polyhaven.com/a/weed_plant_02",
+  "license": "CC0 1.0"
+ },
+ {
+  "id": "shrub_02",
+  "name": "Shrub 02",
+  "categories": [
+   "nature",
+   "plants",
+   "ground cover",
+   "collection: verdant_trail"
+  ],
+  "tags": [
+   "sapling",
+   "vegetation",
+   "environment",
+   "ground cover",
+   "foliage",
+   "forest",
+   "leaves",
+   "bush",
+   "jungle",
+   "nature",
+   "leaf",
+   "plant",
+   "green"
+  ],
+  "folder": "assets/models/shrub_02",
+  "gltf": "assets/models/shrub_02/shrub_02_1k.gltf",
+  "res": "1k",
+  "triangles": 27254,
+  "bbox": [
+   6.573,
+   2.548,
+   2.536
+  ],
+  "bboxMin": [
+   -2.309,
+   -0.606,
+   -1.191
+  ],
+  "bboxMax": [
+   4.264,
+   1.942,
+   1.345
+  ],
+  "upAxis": "Y",
+  "units": "metres",
+  "bboxNote": "From POSITION accessor min/max transformed by the full node hierarchy (translation/rotation/scale applied). Whole-file extent: most foliage files contain several variants laid out side by side; see parts[] for per-variant sizes.",
+  "meshCount": 4,
+  "primitiveCount": 4,
+  "meshes": [
+   "Plane.024",
+   "Plane.029",
+   "Plane.041",
+   "Plane.036"
+  ],
+  "parts": [
+   {
+    "mesh": "Plane.024",
+    "node": "shrub_02_a",
+    "materials": [
+     "shrub_02"
+    ],
+    "triangles": 7590,
+    "size": [
+     1.636,
+     2.158,
+     1.832
+    ],
+    "center": [
+     -1.491,
+     0.863,
+     -0.043
+    ]
+   },
+   {
+    "mesh": "Plane.029",
+    "node": "shrub_02_b",
+    "materials": [
+     "shrub_02"
+    ],
+    "triangles": 5242,
+    "size": [
+     2.063,
+     1.954,
+     1.821
+    ],
+    "center": [
+     0.043,
+     0.654,
+     0.156
+    ]
+   },
+   {
+    "mesh": "Plane.041",
+    "node": "shrub_02_c",
+    "materials": [
+     "shrub_02"
+    ],
+    "triangles": 9234,
+    "size": [
+     2.483,
+     2.382,
+     2.536
+    ],
+    "center": [
+     1.658,
+     0.584,
+     0.077
+    ]
+   },
+   {
+    "mesh": "Plane.036",
+    "node": "shrub_02_d",
+    "materials": [
+     "shrub_02"
+    ],
+    "triangles": 5188,
+    "size": [
+     1.613,
+     1.947,
+     1.817
+    ],
+    "center": [
+     3.458,
+     0.634,
+     -0.1
+    ]
+   }
+  ],
+  "materials": [
+   {
+    "name": "shrub_02",
+    "alphaMode": "MASK",
+    "alphaCutoff": 0.5,
+    "doubleSided": true,
+    "maps": {
+     "baseColor": "textures/shrub_02_diff_1k.jpg",
+     "metallicRoughness": "textures/shrub_02_arm_1k.jpg",
+     "normal": "textures/shrub_02_nor_gl_1k.jpg",
+     "alphaMapSeparate": "textures/shrub_02_alpha_1k.jpg"
+    },
+    "hasAlphaInBaseColor": false
+   }
+  ],
+  "pot": null,
+  "note": "4 tall spindly weedy plants with narrow lanceolate leaves, 1.9-2.4 m tall. Sparse, temperate-weed look. ALPHA: the glTF baseColor is a JPG with no alpha channel, so the MASK/BLEND foliage material renders as solid quads as-is. The upstream alpha mask was downloaded separately to assets/models/shrub_02/textures/shrub_02_alpha_1k.jpg (not referenced by the .gltf): set material.alphaMap to it (same UVs, flipY=false), alphaTest ~0.5, transparent=false, side=DoubleSide.",
+  "sizeBytes": 2083017,
+  "authors": {
+   "Rico Cilliers": "All"
+  },
+  "source": "https://polyhaven.com/a/shrub_02",
+  "license": "CC0 1.0"
+ },
+ {
+  "id": "dry_branches_medium_01",
+  "name": "Dry Branches Medium 01",
+  "categories": [
+   "props",
+   "nature",
+   "plants",
+   "ground cover",
+   "collection: pine_forest",
+   "collection: verdant_trail"
+  ],
+  "tags": [
+   "branches",
+   "dead",
+   "dry",
+   "plants",
+   "nature",
+   "natural",
+   "plant",
+   "outdoor",
+   "foliage",
+   "forest",
+   "jungle",
+   "shrub",
+   "medium",
+   "stick",
+   "twig",
+   "botany",
+   "wood"
+  ],
+  "folder": "assets/models/dry_branches_medium_01",
+  "gltf": "assets/models/dry_branches_medium_01/dry_branches_medium_01_1k.gltf",
+  "res": "1k",
+  "triangles": 16803,
+  "bbox": [
+   1.059,
+   0.341,
+   1.299
+  ],
+  "bboxMin": [
+   -0.547,
+   -0.017,
+   -0.69
+  ],
+  "bboxMax": [
+   0.512,
+   0.324,
+   0.609
+  ],
+  "upAxis": "Y",
+  "units": "metres",
+  "bboxNote": "From POSITION accessor min/max transformed by the full node hierarchy (translation/rotation/scale applied). Whole-file extent: most foliage files contain several variants laid out side by side; see parts[] for per-variant sizes.",
+  "meshCount": 3,
+  "primitiveCount": 3,
+  "meshes": [
+   "branches_b_dynamesh.001",
+   "branches_b_dynamesh.002",
+   "branches_b_dynamesh.003"
+  ],
+  "parts": [
+   {
+    "mesh": "branches_b_dynamesh.001",
+    "node": "dry_branches_medium_01_c",
+    "materials": [
+     "dry_branches_medium_01"
+    ],
+    "triangles": 5616,
+    "size": [
+     0.131,
+     0.143,
+     0.777
+    ],
+    "center": [
+     0.447,
+     0.067,
+     -0.067
+    ]
+   },
+   {
+    "mesh": "branches_b_dynamesh.002",
+    "node": "dry_branches_medium_01_b",
+    "materials": [
+     "dry_branches_medium_01"
+    ],
+    "triangles": 5254,
+    "size": [
+     0.151,
+     0.142,
+     1.039
+    ],
+    "center": [
+     0.033,
+     0.069,
+     0.002
+    ]
+   },
+   {
+    "mesh": "branches_b_dynamesh.003",
+    "node": "dry_branches_medium_01_a",
+    "materials": [
+     "dry_branches_medium_01"
+    ],
+    "triangles": 5933,
+    "size": [
+     0.323,
+     0.341,
+     1.299
+    ],
+    "center": [
+     -0.386,
+     0.154,
+     -0.04
+    ]
+   }
+  ],
+  "materials": [
+   {
+    "name": "dry_branches_medium_01",
+    "alphaMode": "OPAQUE",
+    "alphaCutoff": null,
+    "doubleSided": true,
+    "maps": {
+     "baseColor": "textures/dry_branches_medium_01_diff_1k.jpg",
+     "metallicRoughness": "textures/dry_branches_medium_01_arm_1k.jpg",
+     "normal": "textures/dry_branches_medium_01_nor_gl_1k.jpg"
+    },
+    "hasAlphaInBaseColor": false
+   }
+  ],
+  "pot": null,
+  "note": "3 dead gnarled branches, 0.8-1.3 m long.",
+  "sizeBytes": 3251642,
+  "authors": {
+   "Rico Cilliers": "All"
+  },
+  "source": "https://polyhaven.com/a/dry_branches_medium_01",
+  "license": "CC0 1.0"
+ },
+ {
+  "id": "bark_debris_01",
+  "name": "Bark Debris 01",
+  "categories": [
+   "nature",
+   "ground cover",
+   "plants",
+   "collection: namaqualand"
+  ],
+  "tags": [
+   "karoo",
+   "desert",
+   "dry",
+   "dead tree",
+   "stick"
+  ],
+  "folder": "assets/models/bark_debris_01",
+  "gltf": "assets/models/bark_debris_01/bark_debris_01_1k.gltf",
+  "res": "1k",
+  "triangles": 193406,
+  "bbox": [
+   1.21,
+   0.112,
+   0.675
+  ],
+  "bboxMin": [
+   -0.607,
+   -0.058,
+   -0.382
+  ],
+  "bboxMax": [
+   0.603,
+   0.055,
+   0.292
+  ],
+  "upAxis": "Y",
+  "units": "metres",
+  "bboxNote": "From POSITION accessor min/max transformed by the full node hierarchy (translation/rotation/scale applied). Whole-file extent: most foliage files contain several variants laid out side by side; see parts[] for per-variant sizes.",
+  "meshCount": 4,
+  "primitiveCount": 4,
+  "meshes": [
+   "bark_debris_04_5m.004",
+   "bark_debris_04_5m.005",
+   "bark_debris_04_5m.006",
+   "bark_debris_04_5m"
+  ],
+  "parts": [
+   {
+    "mesh": "bark_debris_04_5m.004",
+    "node": "bark_debris_01_a",
+    "materials": [
+     "bark_debris_01"
+    ],
+    "triangles": 38488,
+    "size": [
+     0.187,
+     0.066,
+     0.399
+    ],
+    "center": [
+     -0.513,
+     0.014,
+     -0.001
+    ]
+   },
+   {
+    "mesh": "bark_debris_04_5m.005",
+    "node": "bark_debris_01_b",
+    "materials": [
+     "bark_debris_01"
+    ],
+    "triangles": 48622,
+    "size": [
+     0.204,
+     0.088,
+     0.465
+    ],
+    "center": [
+     -0.12,
+     0.005,
+     -0.044
+    ]
+   },
+   {
+    "mesh": "bark_debris_04_5m.006",
+    "node": "bark_debris_01_c",
+    "materials": [
+     "bark_debris_01"
+    ],
+    "triangles": 65062,
+    "size": [
+     0.147,
+     0.098,
+     0.572
+    ],
+    "center": [
+     0.182,
+     0.006,
+     -0.097
+    ]
+   },
+   {
+    "mesh": "bark_debris_04_5m",
+    "node": "bark_debris_01_d",
+    "materials": [
+     "bark_debris_01"
+    ],
+    "triangles": 41234,
+    "size": [
+     0.138,
+     0.109,
+     0.606
+    ],
+    "center": [
+     0.534,
+     -0.003,
+     -0.011
+    ]
+   }
+  ],
+  "materials": [
+   {
+    "name": "bark_debris_01",
+    "alphaMode": "OPAQUE",
+    "alphaCutoff": null,
+    "doubleSided": true,
+    "maps": {
+     "baseColor": "textures/bark_debris_01_diff_1k.jpg",
+     "metallicRoughness": "textures/bark_debris_01_arm_1k.jpg",
+     "normal": "textures/bark_debris_01_nor_gl_1k.jpg"
+    },
+    "hasAlphaInBaseColor": false
+   }
+  ],
+  "pot": null,
+  "note": "4 dry bark/stick pieces, 0.4-0.6 m long (from a desert set, but reads as generic bark debris).",
+  "sizeBytes": 8067781,
+  "authors": {
+   "Greg Zaal": "photography",
+   "Jenelle van Heerden": "modeling"
+  },
+  "source": "https://polyhaven.com/a/bark_debris_01",
+  "license": "CC0 1.0"
+ },
+ {
+  "id": "rock_moss_set_02",
+  "name": "Rock Moss Set 02",
+  "categories": [
+   "rocks",
+   "nature",
+   "collection: pine_forest"
+  ],
+  "tags": [
+   "rocks",
+   "outdoor",
+   "stones",
+   "pebbles",
+   "rock",
+   "dirt"
+  ],
+  "folder": "assets/models/rock_moss_set_02",
+  "gltf": "assets/models/rock_moss_set_02/rock_moss_set_02_1k.gltf",
+  "res": "1k",
+  "triangles": 57647,
+  "bbox": [
+   8.278,
+   1.368,
+   3.41
+  ],
+  "bboxMin": [
+   -3.809,
+   -0.315,
+   -1.914
+  ],
+  "bboxMax": [
+   4.47,
+   1.053,
+   1.496
+  ],
+  "upAxis": "Y",
+  "units": "metres",
+  "bboxNote": "From POSITION accessor min/max transformed by the full node hierarchy (translation/rotation/scale applied). Whole-file extent: most foliage files contain several variants laid out side by side; see parts[] for per-variant sizes.",
+  "meshCount": 7,
+  "primitiveCount": 7,
+  "meshes": [
+   "low.001",
+   "moss rock 10.001",
+   "moss rock 13",
+   "moss rock 14.001",
+   "moss rock 11.001",
+   "moss rock 12",
+   "low.004"
+  ],
+  "parts": [
+   {
+    "mesh": "low.001",
+    "node": "rock_moss_set_02_rock08",
+    "materials": [
+     "rock_moss_set_02"
+    ],
+    "triangles": 8000,
+    "size": [
+     1.206,
+     0.529,
+     0.984
+    ],
+    "center": [
+     -0.899,
+     0.253,
+     0.777
+    ]
+   },
+   {
+    "mesh": "moss rock 10.001",
+    "node": "rock_moss_set_02_rock09",
+    "materials": [
+     "rock_moss_set_02"
+    ],
+    "triangles": 7894,
+    "size": [
+     1.629,
+     0.61,
+     1.011
+    ],
+    "center": [
+     0.891,
+     0.267,
+     0.709
+    ]
+   },
+   {
+    "mesh": "moss rock 13",
+    "node": "rock_moss_set_02_rock12",
+    "materials": [
+     "rock_moss_set_02"
+    ],
+    "triangles": 7999,
+    "size": [
+     1.58,
+     0.736,
+     1.443
+    ],
+    "center": [
+     0.192,
+     0.336,
+     -0.965
+    ]
+   },
+   {
+    "mesh": "moss rock 14.001",
+    "node": "rock_moss_set_02_rock13",
+    "materials": [
+     "rock_moss_set_02"
+    ],
+    "triangles": 7928,
+    "size": [
+     2.091,
+     1.256,
+     1.138
+    ],
+    "center": [
+     2.626,
+     0.313,
+     -1.123
+    ]
+   },
+   {
+    "mesh": "moss rock 11.001",
+    "node": "rock_moss_set_02_rock10",
+    "materials": [
+     "rock_moss_set_02"
+    ],
+    "triangles": 8000,
+    "size": [
+     2.203,
+     0.768,
+     1.552
+    ],
+    "center": [
+     3.368,
+     0.36,
+     0.72
+    ]
+   },
+   {
+    "mesh": "moss rock 12",
+    "node": "rock_moss_set_02_rock11",
+    "materials": [
+     "rock_moss_set_02"
+    ],
+    "triangles": 8000,
+    "size": [
+     1.954,
+     1.311,
+     1.529
+    ],
+    "center": [
+     -2.133,
+     0.398,
+     -1.15
+    ]
+   },
+   {
+    "mesh": "low.004",
+    "node": "rock_moss_set_02_rock07",
+    "materials": [
+     "rock_moss_set_02"
+    ],
+    "triangles": 9826,
+    "size": [
+     1.693,
+     0.745,
+     1.215
+    ],
+    "center": [
+     -2.962,
+     0.28,
+     0.724
+    ]
+   }
+  ],
+  "materials": [
+   {
+    "name": "rock_moss_set_02",
+    "alphaMode": "OPAQUE",
+    "alphaCutoff": null,
+    "doubleSided": true,
+    "maps": {
+     "baseColor": "textures/rock_moss_set_02_diff_1k.jpg",
+     "metallicRoughness": "textures/rock_moss_set_02_rough_1k.jpg",
+     "normal": "textures/rock_moss_set_02_nor_gl_1k.jpg"
+    },
+    "hasAlphaInBaseColor": false
+   }
+  ],
+  "pot": null,
+  "note": "7 moss-covered rocks, 1-2.2 m across, 0.5-1.3 m tall.",
+  "sizeBytes": 1942240,
+  "authors": {
+   "Kless Gyzen": "All"
+  },
+  "source": "https://polyhaven.com/a/rock_moss_set_02",
+  "license": "CC0 1.0"
+ }
+]
