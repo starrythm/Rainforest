@@ -1,0 +1,201 @@
+{
+ "contents": "LeafSet023: large heart-shaped (lilac/catalpa-like) green leaves, petiole at left, tip right",
+ "image": "opacity.jpg",
+ "size": [
+  2048,
+  2048
+ ],
+ "threshold": "opacity>=128",
+ "analysis_scale": 4,
+ "min_area_frac": 0.005,
+ "region_count": 6,
+ "conventions": "uv: u right, v up from bottom (three.js, flipY=true). pixel_bbox: y down. stem_edge = bbox edge where the leaf base/petiole is (image orientation: top/bottom/left/right); stem_point_uv = attachment point in UV.",
+ "regions": [
+  {
+   "pixel_bbox": {
+    "x0": 48,
+    "y0": 72,
+    "x1": 964,
+    "y1": 592,
+    "note": "image pixels, y down from top"
+   },
+   "uv": {
+    "u0": 0.02344,
+    "v0": 0.71094,
+    "u1": 0.4707,
+    "v1": 0.96484
+   },
+   "area_frac": 0.06927,
+   "fill_frac_of_bbox": 0.61,
+   "long_axis": "horizontal",
+   "aspect_h_over_w": 0.568,
+   "stem_edge_image": "left",
+   "stem_edge_uv": "u0",
+   "stem_point_uv": [
+    0.02344,
+    0.81586
+   ],
+   "stem_point_px": [
+    48,
+    377
+   ],
+   "stem_source": "visual inspection of atlas (per-atlas orientation), point = centroid of opaque pixels in 3% band at that edge",
+   "id": 0
+  },
+  {
+   "pixel_bbox": {
+    "x0": 1072,
+    "y0": 44,
+    "x1": 2032,
+    "y1": 660,
+    "note": "image pixels, y down from top"
+   },
+   "uv": {
+    "u0": 0.52344,
+    "v0": 0.67773,
+    "u1": 0.99219,
+    "v1": 0.97852
+   },
+   "area_frac": 0.08012,
+   "fill_frac_of_bbox": 0.568,
+   "long_axis": "horizontal",
+   "aspect_h_over_w": 0.642,
+   "stem_edge_image": "left",
+   "stem_edge_uv": "u0",
+   "stem_point_uv": [
+    0.52344,
+    0.82996
+   ],
+   "stem_point_px": [
+    1072,
+    348
+   ],
+   "stem_source": "visual inspection of atlas (per-atlas orientation), point = centroid of opaque pixels in 3% band at that edge",
+   "id": 1
+  },
+  {
+   "pixel_bbox": {
+    "x0": 72,
+    "y0": 744,
+    "x1": 968,
+    "y1": 1316,
+    "note": "image pixels, y down from top"
+   },
+   "uv": {
+    "u0": 0.03516,
+    "v0": 0.35742,
+    "u1": 0.47266,
+    "v1": 0.63672
+   },
+   "area_frac": 0.07151,
+   "fill_frac_of_bbox": 0.585,
+   "long_axis": "horizontal",
+   "aspect_h_over_w": 0.638,
+   "stem_edge_image": "left",
+   "stem_edge_uv": "u0",
+   "stem_point_uv": [
+    0.03516,
+    0.49604
+   ],
+   "stem_point_px": [
+    72,
+    1032
+   ],
+   "stem_source": "visual inspection of atlas (per-atlas orientation), point = centroid of opaque pixels in 3% band at that edge",
+   "id": 2
+  },
+  {
+   "pixel_bbox": {
+    "x0": 1056,
+    "y0": 764,
+    "x1": 2028,
+    "y1": 1304,
+    "note": "image pixels, y down from top"
+   },
+   "uv": {
+    "u0": 0.51562,
+    "v0": 0.36328,
+    "u1": 0.99023,
+    "v1": 0.62695
+   },
+   "area_frac": 0.06391,
+   "fill_frac_of_bbox": 0.511,
+   "long_axis": "horizontal",
+   "aspect_h_over_w": 0.556,
+   "stem_edge_image": "left",
+   "stem_edge_uv": "u0",
+   "stem_point_uv": [
+    0.51562,
+    0.4979
+   ],
+   "stem_point_px": [
+    1056,
+    1028
+   ],
+   "stem_source": "visual inspection of atlas (per-atlas orientation), point = centroid of opaque pixels in 3% band at that edge",
+   "id": 3
+  },
+  {
+   "pixel_bbox": {
+    "x0": 32,
+    "y0": 1412,
+    "x1": 992,
+    "y1": 1992,
+    "note": "image pixels, y down from top"
+   },
+   "uv": {
+    "u0": 0.01562,
+    "v0": 0.02734,
+    "u1": 0.48438,
+    "v1": 0.31055
+   },
+   "area_frac": 0.07232,
+   "fill_frac_of_bbox": 0.545,
+   "long_axis": "horizontal",
+   "aspect_h_over_w": 0.604,
+   "stem_edge_image": "left",
+   "stem_edge_uv": "u0",
+   "stem_point_uv": [
+    0.01562,
+    0.15943
+   ],
+   "stem_point_px": [
+    32,
+    1721
+   ],
+   "stem_source": "visual inspection of atlas (per-atlas orientation), point = centroid of opaque pixels in 3% band at that edge",
+   "id": 4
+  },
+  {
+   "pixel_bbox": {
+    "x0": 1136,
+    "y0": 1440,
+    "x1": 1996,
+    "y1": 1972,
+    "note": "image pixels, y down from top"
+   },
+   "uv": {
+    "u0": 0.55469,
+    "v0": 0.03711,
+    "u1": 0.97461,
+    "v1": 0.29688
+   },
+   "area_frac": 0.05777,
+   "fill_frac_of_bbox": 0.53,
+   "long_axis": "horizontal",
+   "aspect_h_over_w": 0.619,
+   "stem_edge_image": "left",
+   "stem_edge_uv": "u0",
+   "stem_point_uv": [
+    0.55469,
+    0.16606
+   ],
+   "stem_point_px": [
+    1136,
+    1708
+   ],
+   "stem_source": "visual inspection of atlas (per-atlas orientation), point = centroid of opaque pixels in 3% band at that edge",
+   "id": 5
+  }
+ ]
+}

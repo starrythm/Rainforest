@@ -1,0 +1,294 @@
+{
+ "contents": "LeafSet024: broad ovate serrated green leaves (beech/hornbeam-like), petiole at bottom",
+ "image": "opacity.jpg",
+ "size": [
+  2048,
+  2048
+ ],
+ "threshold": "opacity>=128",
+ "analysis_scale": 4,
+ "min_area_frac": 0.005,
+ "region_count": 9,
+ "conventions": "uv: u right, v up from bottom (three.js, flipY=true). pixel_bbox: y down. stem_edge = bbox edge where the leaf base/petiole is (image orientation: top/bottom/left/right); stem_point_uv = attachment point in UV.",
+ "regions": [
+  {
+   "pixel_bbox": {
+    "x0": 96,
+    "y0": 12,
+    "x1": 596,
+    "y1": 672,
+    "note": "image pixels, y down from top"
+   },
+   "uv": {
+    "u0": 0.04688,
+    "v0": 0.67188,
+    "u1": 0.29102,
+    "v1": 0.99414
+   },
+   "area_frac": 0.04994,
+   "fill_frac_of_bbox": 0.635,
+   "long_axis": "vertical",
+   "aspect_h_over_w": 1.32,
+   "stem_edge_image": "bottom",
+   "stem_edge_uv": "v0 (bottom of bbox in three.js UV)",
+   "stem_point_uv": [
+    0.17855,
+    0.67188
+   ],
+   "stem_point_px": [
+    366,
+    672
+   ],
+   "stem_source": "visual inspection of atlas (per-atlas orientation), point = centroid of opaque pixels in 3% band at that edge",
+   "id": 0
+  },
+  {
+   "pixel_bbox": {
+    "x0": 800,
+    "y0": 8,
+    "x1": 1248,
+    "y1": 660,
+    "note": "image pixels, y down from top"
+   },
+   "uv": {
+    "u0": 0.39062,
+    "v0": 0.67773,
+    "u1": 0.60938,
+    "v1": 0.99609
+   },
+   "area_frac": 0.0431,
+   "fill_frac_of_bbox": 0.619,
+   "long_axis": "vertical",
+   "aspect_h_over_w": 1.455,
+   "stem_edge_image": "bottom",
+   "stem_edge_uv": "v0 (bottom of bbox in three.js UV)",
+   "stem_point_uv": [
+    0.49725,
+    0.67773
+   ],
+   "stem_point_px": [
+    1018,
+    660
+   ],
+   "stem_source": "visual inspection of atlas (per-atlas orientation), point = centroid of opaque pixels in 3% band at that edge",
+   "id": 1
+  },
+  {
+   "pixel_bbox": {
+    "x0": 1472,
+    "y0": 16,
+    "x1": 1944,
+    "y1": 664,
+    "note": "image pixels, y down from top"
+   },
+   "uv": {
+    "u0": 0.71875,
+    "v0": 0.67578,
+    "u1": 0.94922,
+    "v1": 0.99219
+   },
+   "area_frac": 0.04628,
+   "fill_frac_of_bbox": 0.635,
+   "long_axis": "vertical",
+   "aspect_h_over_w": 1.373,
+   "stem_edge_image": "bottom",
+   "stem_edge_uv": "v0 (bottom of bbox in three.js UV)",
+   "stem_point_uv": [
+    0.82715,
+    0.67578
+   ],
+   "stem_point_px": [
+    1694,
+    664
+   ],
+   "stem_source": "visual inspection of atlas (per-atlas orientation), point = centroid of opaque pixels in 3% band at that edge",
+   "id": 2
+  },
+  {
+   "pixel_bbox": {
+    "x0": 108,
+    "y0": 704,
+    "x1": 572,
+    "y1": 1340,
+    "note": "image pixels, y down from top"
+   },
+   "uv": {
+    "u0": 0.05273,
+    "v0": 0.3457,
+    "u1": 0.2793,
+    "v1": 0.65625
+   },
+   "area_frac": 0.04491,
+   "fill_frac_of_bbox": 0.638,
+   "long_axis": "vertical",
+   "aspect_h_over_w": 1.371,
+   "stem_edge_image": "bottom",
+   "stem_edge_uv": "v0 (bottom of bbox in three.js UV)",
+   "stem_point_uv": [
+    0.16113,
+    0.3457
+   ],
+   "stem_point_px": [
+    330,
+    1340
+   ],
+   "stem_source": "visual inspection of atlas (per-atlas orientation), point = centroid of opaque pixels in 3% band at that edge",
+   "id": 3
+  },
+  {
+   "pixel_bbox": {
+    "x0": 1472,
+    "y0": 696,
+    "x1": 1932,
+    "y1": 1356,
+    "note": "image pixels, y down from top"
+   },
+   "uv": {
+    "u0": 0.71875,
+    "v0": 0.33789,
+    "u1": 0.94336,
+    "v1": 0.66016
+   },
+   "area_frac": 0.05047,
+   "fill_frac_of_bbox": 0.697,
+   "long_axis": "vertical",
+   "aspect_h_over_w": 1.435,
+   "stem_edge_image": "bottom",
+   "stem_edge_uv": "v0 (bottom of bbox in three.js UV)",
+   "stem_point_uv": [
+    0.83569,
+    0.33789
+   ],
+   "stem_point_px": [
+    1712,
+    1356
+   ],
+   "stem_source": "visual inspection of atlas (per-atlas orientation), point = centroid of opaque pixels in 3% band at that edge",
+   "id": 4
+  },
+  {
+   "pixel_bbox": {
+    "x0": 796,
+    "y0": 724,
+    "x1": 1260,
+    "y1": 1352,
+    "note": "image pixels, y down from top"
+   },
+   "uv": {
+    "u0": 0.38867,
+    "v0": 0.33984,
+    "u1": 0.61523,
+    "v1": 0.64648
+   },
+   "area_frac": 0.04541,
+   "fill_frac_of_bbox": 0.654,
+   "long_axis": "vertical",
+   "aspect_h_over_w": 1.353,
+   "stem_edge_image": "bottom",
+   "stem_edge_uv": "v0 (bottom of bbox in three.js UV)",
+   "stem_point_uv": [
+    0.50195,
+    0.33984
+   ],
+   "stem_point_px": [
+    1028,
+    1352
+   ],
+   "stem_source": "visual inspection of atlas (per-atlas orientation), point = centroid of opaque pixels in 3% band at that edge",
+   "id": 5
+  },
+  {
+   "pixel_bbox": {
+    "x0": 104,
+    "y0": 1384,
+    "x1": 568,
+    "y1": 2024,
+    "note": "image pixels, y down from top"
+   },
+   "uv": {
+    "u0": 0.05078,
+    "v0": 0.01172,
+    "u1": 0.27734,
+    "v1": 0.32422
+   },
+   "area_frac": 0.04638,
+   "fill_frac_of_bbox": 0.655,
+   "long_axis": "vertical",
+   "aspect_h_over_w": 1.379,
+   "stem_edge_image": "bottom",
+   "stem_edge_uv": "v0 (bottom of bbox in three.js UV)",
+   "stem_point_uv": [
+    0.19327,
+    0.01172
+   ],
+   "stem_point_px": [
+    396,
+    2024
+   ],
+   "stem_source": "visual inspection of atlas (per-atlas orientation), point = centroid of opaque pixels in 3% band at that edge",
+   "id": 6
+  },
+  {
+   "pixel_bbox": {
+    "x0": 784,
+    "y0": 1380,
+    "x1": 1260,
+    "y1": 2028,
+    "note": "image pixels, y down from top"
+   },
+   "uv": {
+    "u0": 0.38281,
+    "v0": 0.00977,
+    "u1": 0.61523,
+    "v1": 0.32617
+   },
+   "area_frac": 0.04878,
+   "fill_frac_of_bbox": 0.663,
+   "long_axis": "vertical",
+   "aspect_h_over_w": 1.361,
+   "stem_edge_image": "bottom",
+   "stem_edge_uv": "v0 (bottom of bbox in three.js UV)",
+   "stem_point_uv": [
+    0.49316,
+    0.00977
+   ],
+   "stem_point_px": [
+    1010,
+    2028
+   ],
+   "stem_source": "visual inspection of atlas (per-atlas orientation), point = centroid of opaque pixels in 3% band at that edge",
+   "id": 7
+  },
+  {
+   "pixel_bbox": {
+    "x0": 1468,
+    "y0": 1388,
+    "x1": 1932,
+    "y1": 2032,
+    "note": "image pixels, y down from top"
+   },
+   "uv": {
+    "u0": 0.7168,
+    "v0": 0.00781,
+    "u1": 0.94336,
+    "v1": 0.32227
+   },
+   "area_frac": 0.04039,
+   "fill_frac_of_bbox": 0.567,
+   "long_axis": "vertical",
+   "aspect_h_over_w": 1.388,
+   "stem_edge_image": "bottom",
+   "stem_edge_uv": "v0 (bottom of bbox in three.js UV)",
+   "stem_point_uv": [
+    0.82253,
+    0.00781
+   ],
+   "stem_point_px": [
+    1685,
+    2032
+   ],
+   "stem_source": "visual inspection of atlas (per-atlas orientation), point = centroid of opaque pixels in 3% band at that edge",
+   "id": 8
+  }
+ ]
+}
