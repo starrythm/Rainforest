@@ -1,0 +1,9 @@
+# drawn and mixed by the page and the scripts
+shots/
+*.mp4
+*.wav
+# the address and key of a rented machine
+colab.json
+__pycache__/
+node_modules/
+.DS_Store

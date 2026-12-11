@@ -1,0 +1,4 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>雨林 · 声音</title>
+<script type="importmap">{ "imports": { "three": "./vendor/three.module.js", "three/addons/": "./vendor/addons/" } }</script></head>
+<body><script type="module">import { wav } from './forest/cut.js'; window.__s = null; wav().then((r) => { window.__s = r; }, (e) => { window.__s = { err: String(e.stack || e) }; });</script></body></html>
