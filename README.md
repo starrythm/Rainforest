@@ -9,45 +9,6 @@
 | ![闪电照亮林子](docs/storm-3.5s.jpg) | ![板根大树](docs/tree-5.3s.jpg) | ![路上的积水](docs/puddle-9.3s.jpg) |
 | ![林间空地](docs/clearing-16.7s.jpg) | ![近处的湿叶子](docs/leaves-20.4s.jpg) | ![抬头看树冠](docs/canopy-27.3s.jpg) |
 
-## 运行
-
-需要 Node 18 以上、Chrome 或 Edge，以及一块独立显卡（在 RTX 4060 Laptop 8 GB 和 NVIDIA L4 上试过）。没有要安装的依赖。
-
-```sh
-node tools/server.mjs
-```
-
-打开 http://localhost:8765 ，等一两分钟，左下角出现 `ready` 就好了。中间页面会有一阵没有反应，那是在预先算好叶片之间的碰撞。
-
-页面不会自己播放。它像一台摄影机，要哪一刻就画哪一刻。在浏览器控制台里输入：
-
-```js
-await __take.still(5.3, 'try', 96)   // 第 5.3 秒，96 个子帧，存到 shots/take/try.jpg
-```
-
-## 渲染整部片子
-
-**在自己的电脑上**，于控制台里依次执行。RTX 4060 Laptop 画一帧约 5 秒，整部要两个多小时。
-
-```js
-__take.go(() => __take.rollFilm({ n: 96 }))   // 1800 张画面，存到 shots/film/f/
-__take.roll.i                                 // 看画到第几帧
-__take.go(() => __take.cut())                 // 画完后合成 shots/film/rainforest.mp4，含声音
-```
-
-**在带 NVIDIA 显卡的 Linux 机器上**，成片就是这样渲的：Colab 的 L4，48 分钟。
-
-```sh
-sh cloud/setup.sh                    # Chrome、ffmpeg、显卡的 EGL 配置
-node tools/server.mjs &
-python3 cloud/render.py frames       # 画面，存到 shots/frames/
-python3 cloud/sound.py               # 声音，存到 shots/film/sound.wav
-python3 cloud/check.py shots/frames  # 查缺帧、镜头突跳和闪烁
-python3 cloud/encode.py shots/frames shots/film/sound.wav rainforest
-```
-
-画面可以重复渲出，同一种显卡上几乎逐像素相同。声音则不会逐个采样相同：脚步每次随机挑一段录音，雷声的音高也会略有变化。
-
 ## 怎么做的
 
 - **光。** 一帧由 96 个子帧相加而成。每个子帧只用一小块天空照明，有自己的阴影、快门瞬间和光圈位置，合起来就是柔和的天光、景深和运动模糊。`forest/light.js` `forest/render.js`
